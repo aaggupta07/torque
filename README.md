@@ -6,6 +6,11 @@ This project implements a **peer-to-peer**, **end-to-end** encrypted chat applic
 - Supporting real-time bidirectional messaging between users through onion-routed circuits
 - Implementing a simple TUI (Ratatui)
 
+Contributors:
+- Mewski
+- aaggupta07
+- thealtofwar
+
 ## Technical Overview
 
 This project implements a decentralized, anonymous peer-to-peer chat application using Rust and leveraging the [libp2p](https://docs.rs/libp2p/latest/libp2p/) networking stack. The project provides strong privacy guarantees through onion routing and end-to-end encryption.
